@@ -1,0 +1,10 @@
+public class Getfirst {
+    public static String generator(String[] generator) {
+        String[] retval = {"aa", "ab", "zz"};
+        generator = retval;
+        return generator;
+    }
+}
+public static void main (String[] args) {
+    System.out.println(generator(""));
+}
